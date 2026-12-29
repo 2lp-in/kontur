@@ -3,9 +3,9 @@
   "slug": "kontur",
   "title": "Kontur",
   "site_type": "doc",
-  "tagline": "Controlador de Telemetria e Sincronia de Fronteira",
-  "summary": "Controlador de quarentena de Pull Requests, telemetria de webhooks e sincronia de espelhos.",
-  "abstract": "O Kontur é o controlador autônomo de fronteira do ecossistema, isolando contribuições externas em quarentena no namespace inbox/*, reconciliando eventos de webhooks e sincronizando espelhos.",
+  "tagline": "Controlador de sincronia de tickets e espelhamento de fronteira",
+  "summary": "Controlador de sincronia de tickets entre forjas e espelhamento de fronteira.",
+  "abstract": "O Kontur é o controlador de sincronia de tickets entre forjas (Gambi, GitHub, Codeberg) e espelhamento de fronteira do ecossistema Tulipa.",
   "tags": ["border", "telemetry", "forgejo", "sync", "rust", "tulipa"],
   "icon": "📡",
   "theme": {
