@@ -1,6 +1,6 @@
 # kontur
 
-Controlador de Telemetria, Acoplamento e Sincronia de Fronteira
+Controlador de sincronia de tickets e espelhamento de fronteira
 
 ## 📋 Conformidade GOST
 

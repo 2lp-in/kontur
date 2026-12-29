@@ -1,9 +1,9 @@
 [package]
 name = "kontur"
-version = "0.1.0-dev.50+20261124.e413871"
+version = "0.1.0-dev.51+20261128.315a75d"
 edition = "2024"
 authors = ["Lumen Pink <hi@lumen.pink>"]
-description = "Kontur (kt) — Controlador de Telemetria, Acoplamento e Sincronia de Fronteira"
+description = "Kontur (kt) — Controlador de sincronia de tickets e espelhamento de fronteira"
 license = "GPL-3.0-or-later"
 repository = "https://codeberg.org/lumenpink/kontur"
 homepage = "https://kontur.2lp.in"
